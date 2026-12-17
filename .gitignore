@@ -1,0 +1,4 @@
+*.zip
+UCI HAR Dataset/
+.ipynb_checkpoints/
+__pycache__/
